@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'friendlycaptcha/sdk' => array(
-            'pretty_version' => '0.2.3',
-            'version' => '0.2.3.0',
-            'reference' => '9bd060f71b1cbcd4eeddb038db3fd7fe5e49189d',
+            'pretty_version' => '0.3.0',
+            'version' => '0.3.0.0',
+            'reference' => '2217a5e8258bf028cf821d31da784460fa3dc21c',
             'type' => 'library',
             'install_path' => __DIR__ . '/../friendlycaptcha/sdk',
             'aliases' => array(),
